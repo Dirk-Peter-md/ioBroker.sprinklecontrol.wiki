@@ -1,1 +1,0 @@
-[Sprinklecontrol Wiki Deutsch](/Dirk-Peter-md/ioBroker.sprinklecontrol/wiki/Sprinklecontrol-Wiki-Deutsch)
