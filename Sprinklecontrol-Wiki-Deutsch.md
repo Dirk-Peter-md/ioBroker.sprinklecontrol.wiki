@@ -1,6 +1,5 @@
-![Logo](admin/sprinklecontrol.png)
+![Logo](https://github.com/user-attachments/assets/abc1f3bd-5608-4508-a1d9-9cd264dfe70f)
 # ioBroker.sprinklecontrol
-
 
 
 ![Number of Installations](http://iobroker.live/badges/sprinklecontrol-installed.svg) 
