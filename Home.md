@@ -1,1 +1,1 @@
-Welcome to the ioBroker.sprinklecontrol wiki!
+[Sprinklecontrol Wiki Deutsch](https://github.com/Dirk-Peter-md/ioBroker.sprinklecontrol/wiki/Sprinklecontrol-Wiki-Deutsch)
