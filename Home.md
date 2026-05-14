@@ -5,4 +5,4 @@
 
 ### *Der Adapter zur individuellen automatischen Gartenbewässerung. << so wie es jeder mag >> ;-)*
 
-[Beschreibung des Adapters SprinkleControl](Sprinklecontrol-Wiki-Deutsch.md)
+[Beschreibung des Adapters SprinkleControl](Sprinklecontrol-Wiki-Deutsch)
